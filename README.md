@@ -99,8 +99,7 @@ Use appropriate permissions when connecting Google services. Review AI-generated
 
 ## License
 
-[Add your chosen open-source license here.]
-
+It's free to use. Give a star if you find it useful.
 ---
 
 **Built to make marketing analytics easier to understand with AI.**
